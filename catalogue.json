@@ -10,7 +10,7 @@
       "author": "Allkin",
       "category": "operations",
       "drawing": "sliders",
-      "updatedAt": "2026-11-21T06:33:51.820Z",
+      "updatedAt": "2026-11-21T07:33:52+01:00",
       "locales": {
         "en": {
           "name": "Allkin administration",
@@ -80,7 +80,7 @@
       "author": "Allkin",
       "category": "writing",
       "drawing": "sparkle",
-      "updatedAt": "2026-11-03T11:56:50+01:00",
+      "updatedAt": "2026-11-21T07:33:52+01:00",
       "locales": {
         "en": {
           "name": "Clear answers",
@@ -140,7 +140,7 @@
       "author": "Allkin",
       "category": "code",
       "drawing": "magnifier",
-      "updatedAt": "2026-11-03T11:56:50+01:00",
+      "updatedAt": "2026-11-21T07:33:52+01:00",
       "locales": {
         "en": {
           "name": "Code review",
@@ -200,7 +200,7 @@
       "author": "Allkin",
       "category": "communication",
       "drawing": "forum",
-      "updatedAt": "2026-11-03T11:56:50+01:00",
+      "updatedAt": "2026-11-21T07:33:52+01:00",
       "locales": {
         "en": {
           "name": "Community management",
@@ -570,7 +570,7 @@
       "author": "Allkin",
       "category": "code",
       "drawing": "puzzle",
-      "updatedAt": "2026-11-16T23:25:48+01:00",
+      "updatedAt": "2026-11-21T07:33:52+01:00",
       "locales": {
         "en": {
           "name": "Create integrations",
@@ -640,7 +640,7 @@
       "author": "Allkin",
       "category": "code",
       "drawing": "plug",
-      "updatedAt": "2026-11-16T23:25:48+01:00",
+      "updatedAt": "2026-11-21T07:33:52+01:00",
       "locales": {
         "en": {
           "name": "Create services",
@@ -705,7 +705,7 @@
       "author": "Allkin",
       "category": "analysis",
       "drawing": "chart",
-      "updatedAt": "2026-11-09T22:17:36+01:00",
+      "updatedAt": "2026-11-21T07:33:52+01:00",
       "locales": {
         "en": {
           "name": "Data analysis",
@@ -795,7 +795,7 @@
       "author": "Allkin",
       "category": "communication",
       "drawing": "plane",
-      "updatedAt": "2026-11-03T11:56:50+01:00",
+      "updatedAt": "2026-11-21T07:33:52+01:00",
       "locales": {
         "en": {
           "name": "E-mail drafting",
@@ -855,7 +855,7 @@
       "author": "Allkin",
       "category": "operations",
       "drawing": "house",
-      "updatedAt": "2026-11-10T23:47:24+01:00",
+      "updatedAt": "2026-11-21T07:33:52+01:00",
       "locales": {
         "en": {
           "name": "Home Assistant administration",
@@ -940,7 +940,7 @@
       "author": "Allkin",
       "category": "operations",
       "drawing": "journal",
-      "updatedAt": "2026-11-03T11:56:50+01:00",
+      "updatedAt": "2026-11-21T07:33:52+01:00",
       "locales": {
         "en": {
           "name": "Incident report",
@@ -1000,7 +1000,7 @@
       "author": "Allkin",
       "category": "operations",
       "drawing": "clock",
-      "updatedAt": "2026-11-03T11:56:50+01:00",
+      "updatedAt": "2026-11-21T07:33:52+01:00",
       "locales": {
         "en": {
           "name": "Manage actions",
@@ -1060,7 +1060,7 @@
       "author": "Allkin",
       "category": "writing",
       "drawing": "markdown",
-      "updatedAt": "2026-11-03T11:56:50+01:00",
+      "updatedAt": "2026-11-21T07:33:52+01:00",
       "locales": {
         "en": {
           "name": "Markdown tables",
@@ -1120,7 +1120,7 @@
       "author": "Allkin",
       "category": "organisation",
       "drawing": "notebook",
-      "updatedAt": "2026-11-03T11:56:50+01:00",
+      "updatedAt": "2026-11-21T07:33:52+01:00",
       "locales": {
         "en": {
           "name": "Meeting notes",
@@ -1175,12 +1175,12 @@
     {
       "id": "migrate-agents",
       "name": "migrate-agents",
-      "version": "1.0.2",
+      "version": "1.0.3",
       "description": "Use when the user wants to bring agents from another agent platform into Allkin — OpenClaw (ex Clawdbot, Moltbot), NanoClaw — or uploads an archive of such an install. Reads the archive without its secrets, inventories agents, roles, memories, competences, scheduled tasks and channels, rewrites each agent for Allkin and hands back .allkin archives to import plus a to-do list.",
       "author": "Allkin",
       "category": "operations",
       "drawing": "people",
-      "updatedAt": "2026-11-15T13:52:07+01:00",
+      "updatedAt": "2026-11-21T07:33:52+01:00",
       "locales": {
         "en": {
           "name": "Migrate agents",
@@ -1268,12 +1268,12 @@
         {
           "path": "skill.json",
           "size": 1275,
-          "sha256": "dabb5716ba72191b5729d333eec78c570227a64fdd7afc07272926836749f19e"
+          "sha256": "9d80f2212419ad8d65221a16853509bf23568478f94b3b4295d20491966c29ad"
         },
         {
           "path": "tests/migrate.test.mjs",
           "size": 10648,
-          "sha256": "f24c869bc8137174031201a4f80f125c48dab4c52e0a4805b67e06d1bcdabbcf"
+          "sha256": "c955e68e8f136f19a0bff8348f8fbb8b5f18989a4806fe9e90ab30ab950aea58"
         }
       ]
     },
@@ -1285,7 +1285,7 @@
       "author": "Allkin",
       "category": "writing",
       "drawing": "sheet",
-      "updatedAt": "2026-11-15T13:52:07+01:00",
+      "updatedAt": "2026-11-21T07:33:52+01:00",
       "locales": {
         "en": {
           "name": "Word and Excel documents",
@@ -1345,7 +1345,7 @@
       "author": "Allkin",
       "category": "organisation",
       "drawing": "checklist",
-      "updatedAt": "2026-11-03T11:56:50+01:00",
+      "updatedAt": "2026-11-21T07:33:52+01:00",
       "locales": {
         "en": {
           "name": "Project plan",
@@ -1405,7 +1405,7 @@
       "author": "Allkin",
       "category": "analysis",
       "drawing": "scroll",
-      "updatedAt": "2026-11-03T11:56:50+01:00",
+      "updatedAt": "2026-11-21T07:33:52+01:00",
       "locales": {
         "en": {
           "name": "Research brief",
@@ -1465,7 +1465,7 @@
       "author": "Allkin",
       "category": "operations",
       "drawing": "cpu",
-      "updatedAt": "2026-11-09T22:17:36+01:00",
+      "updatedAt": "2026-11-21T07:33:52+01:00",
       "locales": {
         "en": {
           "name": "Server health check",
@@ -1525,7 +1525,7 @@
       "author": "Allkin",
       "category": "operations",
       "drawing": "terminal",
-      "updatedAt": "2026-11-21T06:33:52.101Z",
+      "updatedAt": "2026-11-21T07:33:52+01:00",
       "locales": {
         "en": {
           "name": "System administration",
@@ -1605,7 +1605,7 @@
       "author": "Allkin",
       "category": "analysis",
       "drawing": "globe",
-      "updatedAt": "2026-11-09T22:17:36+01:00",
+      "updatedAt": "2026-11-21T07:33:52+01:00",
       "locales": {
         "en": {
           "name": "Topic watch",
@@ -1665,7 +1665,7 @@
       "author": "Allkin",
       "category": "writing",
       "drawing": "palette",
-      "updatedAt": "2026-11-09T22:17:36+01:00",
+      "updatedAt": "2026-11-21T07:33:52+01:00",
       "locales": {
         "en": {
           "name": "Typography",
@@ -1725,7 +1725,7 @@
       "author": "Allkin",
       "category": "writing",
       "drawing": "page",
-      "updatedAt": "2026-11-09T22:17:36+01:00",
+      "updatedAt": "2026-11-21T07:33:52+01:00",
       "locales": {
         "en": {
           "name": "Writing revision",
