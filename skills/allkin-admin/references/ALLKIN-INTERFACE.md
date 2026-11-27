@@ -31,7 +31,8 @@ competence (fr « compétence »). An action is fr « action ». Use those words
 | **Integrations** (fr « Intégrations ») | What is installed, as tiles; **Add** (the page's foot) browses what the repositories offer, Install / Update. |
 | **Services** | The connections the agents use (APIs, SSH machines, Home Assistant, mail…): create one, its key, its test, its approval rules, its switch "Act without approval". |
 | **Competences** (fr « Compétences ») | Everything the repositories offer, by category; a competence is given to an agent on the agent's page. |
-| **Help** (fr « Aide ») | The help. |
+| **Help** (fr « Aide ») | Three things: a field to ask a question about Allkin — sent, in a new conversation, to an agent that holds the competence "Allkin administration", chosen at the head of the field; "Add to an agent" under it gives the competence to another agent, or creates the model Administrator —, the keyboard shortcuts (`?` opens them), and three buttons in the page's bar — **Documentation** and **Forum**, each opening in a tab of Allkin, and **GitHub** (the project's page, in the browser). |
+| **Forum** | The community's site, shown inside Allkin. |
 
 ## Settings: seven pages
 

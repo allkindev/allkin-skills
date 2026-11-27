@@ -5,8 +5,8 @@
     {
       "id": "allkin-admin",
       "name": "allkin-admin",
-      "version": "1.0.0",
-      "description": "Use for anything about Allkin itself on this machine — how it is installed and where its files are, its service, its logs, its updates and backups, its agents, actions, integrations, services, competences, settings, firewall and SSH pages, its event log — or when the user asks \"how do I … in Allkin\", \"why does Allkin …\", \"set Allkin up so that …\", \"Allkin is down / slow / broken\". What you do yourself with your tools, what you hand to the user as a precise path in the interface, and the lines you never cross.",
+      "version": "1.0.1",
+      "description": "Use for anything about Allkin itself — how it is used (agents, models, rights, conversations, memory, files, missions, actions, shortcuts, services, integrations, competences, split screen, keyboard shortcuts), how it is installed and where its files are, its service, its logs, its updates and backups, its settings, firewall and SSH pages, its event log — or when the user asks \"how do I … in Allkin\", \"what is … in Allkin\", \"why does Allkin …\", \"set Allkin up so that …\", \"Allkin is down / slow / broken\". Allkin's documentation, what you do yourself with your tools, what you hand to the user as a precise path in the interface, and the lines you never cross.",
       "author": "Allkin",
       "category": "operations",
       "drawing": "sliders",
@@ -14,61 +14,66 @@
       "locales": {
         "en": {
           "name": "Allkin administration",
-          "description": "Allkin inside out: its installation, service, logs, updates, backups, event log, pages and settings — what the agent does with its own tools, the exact path in the interface for what is yours, and the lines it never crosses."
+          "description": "Allkin inside out: its documentation — agents, conversations, missions, actions, files, pages and settings —, its installation, service, logs, updates, backups and event log. The agent answers your questions about Allkin, does what its own tools allow, gives the exact path in the interface for what is yours, and never crosses Allkin's lines."
         },
         "fr": {
           "name": "Administration d'Allkin",
-          "description": "Allkin de fond en comble : son installation, son service, ses journaux, ses mises à jour, ses sauvegardes, son journal d'événements, ses pages et ses réglages — ce que l'agent fait avec ses propres outils, le chemin exact dans l'interface pour ce qui vous revient, et les limites qu'il ne franchit jamais."
+          "description": "Allkin de fond en comble : sa documentation — agents, conversations, missions, actions, fichiers, pages et réglages —, son installation, son service, ses journaux, ses mises à jour, ses sauvegardes et son journal d'événements. L'agent répond à vos questions sur Allkin, fait ce que ses propres outils permettent, vous donne le chemin exact dans l'interface pour ce qui vous revient, et ne franchit jamais les limites d'Allkin."
         },
         "es": {
           "name": "Administración de Allkin",
-          "description": "Allkin a fondo: su instalación, su servicio, sus registros, sus actualizaciones, sus copias de seguridad, su registro de eventos, sus páginas y ajustes — lo que el agente hace con sus propias herramientas, la ruta exacta en la interfaz para lo que le corresponde a usted, y los límites que nunca cruza."
+          "description": "Allkin a fondo: su documentación — agentes, conversaciones, misiones, acciones, archivos, páginas y ajustes —, su instalación, su servicio, sus registros, sus actualizaciones, sus copias de seguridad y su registro de eventos. El agente responde a sus preguntas sobre Allkin, hace lo que sus propias herramientas permiten, le da la ruta exacta en la interfaz para lo que le corresponde a usted, y nunca cruza los límites de Allkin."
         },
         "de": {
           "name": "Allkin-Administration",
-          "description": "Allkin von Grund auf: Installation, Dienst, Protokolle, Updates, Sicherungen, Ereignisprotokoll, Seiten und Einstellungen — was der Agent mit seinen eigenen Werkzeugen erledigt, der genaue Weg in der Oberfläche für das, was Ihnen zusteht, und die Grenzen, die er nie überschreitet."
+          "description": "Allkin von Grund auf: seine Dokumentation — Agenten, Unterhaltungen, Missionen, Aktionen, Dateien, Seiten und Einstellungen —, Installation, Dienst, Protokolle, Updates, Sicherungen und Ereignisprotokoll. Der Agent beantwortet Ihre Fragen zu Allkin, erledigt, was seine eigenen Werkzeuge erlauben, nennt Ihnen den genauen Weg in der Oberfläche für das, was Ihnen zusteht, und überschreitet nie die Grenzen von Allkin."
         }
       },
       "files": [
         {
           "path": "README-DE.md",
-          "size": 1177,
-          "sha256": "768d05297a9a9eb28d85c99fd4d0d3098c587b0956e9b43d9c1db76d6aa434ac"
+          "size": 1469,
+          "sha256": "fcf186529a0cf865cca3e499d7c6b0e4ca2a675e3bf3bf629ea5e89ae0abe596"
         },
         {
           "path": "README-ES.md",
-          "size": 1119,
-          "sha256": "be4aca54afec44fbc83603ca46bf3ed5e50d1c3f7a377195340533497f055d30"
+          "size": 1374,
+          "sha256": "a5345af9a84b0504266cbadb10e3ea44cd887e86b7ffff48b56bf83f065628d6"
         },
         {
           "path": "README-FR.md",
-          "size": 1164,
-          "sha256": "887b5f8332eeef6532f0f847fd6a4e61b447716d33beae8ca3f44186a80c4613"
+          "size": 1424,
+          "sha256": "cffe561234daa25d05239413621fbc9f104360af0728deb5f3781d1b0247012b"
         },
         {
           "path": "README.md",
-          "size": 958,
-          "sha256": "35993e5fe77c02bded4322059119bccf851d85deaa588ef03e116d50dc88b297"
+          "size": 1188,
+          "sha256": "fd6d870d101297c5993eec281928c0b966f64520a9f595cfa57dffd6e4aa2fce"
         },
         {
           "path": "SKILL.md",
-          "size": 8432,
-          "sha256": "1bb3e730a5a73f22886c3bc63357ef4260f95f7d1f847d8905c1095fbb0dd699"
+          "size": 9772,
+          "sha256": "38320689a380d140d1e1b05b8a9d747372187cc58326381c4c45a5e888c47661"
         },
         {
           "path": "references/ALLKIN-FILES.md",
-          "size": 7784,
-          "sha256": "808c60fd5b308078baf1b7f5ce11da42e84ae7223bd7008eac89fcfd8aa14e72"
+          "size": 8490,
+          "sha256": "e921cadbc3227e8dac67102cd7c89cf0475f87d91cd2c1c1ac907750fd7c5b28"
+        },
+        {
+          "path": "references/ALLKIN-GUIDE.md",
+          "size": 13756,
+          "sha256": "5580127c0bdbd17f70440bf453756f6ae774f4952275f04fa5a84a67293f9607"
         },
         {
           "path": "references/ALLKIN-INTERFACE.md",
-          "size": 6842,
-          "sha256": "412b62825986df5484a7ff691225dfe9f0f4091d064b4aa6b0575a75a97366c5"
+          "size": 7379,
+          "sha256": "dbd6c1b9adfe1fc65b5cf65f2050a356ce27ce86894275c885cd8e49b65d6aba"
         },
         {
           "path": "skill.json",
-          "size": 1582,
-          "sha256": "913b2a680a25bca9490d2d3abdfa8d913689a8bada76c602b44412e8ce506a83"
+          "size": 2097,
+          "sha256": "96c1c191d97a2f3e25e1f8c85b4c45648f35bb6151f4ba2308af84527c21ffaa"
         }
       ]
     },
@@ -1180,7 +1185,7 @@
       "author": "Allkin",
       "category": "operations",
       "drawing": "people",
-      "updatedAt": "2026-11-21T07:33:52+01:00",
+      "updatedAt": "2026-11-26T21:43:45+01:00",
       "locales": {
         "en": {
           "name": "Migrate agents",

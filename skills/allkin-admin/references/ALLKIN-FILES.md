@@ -60,10 +60,15 @@ Read only, always — the server owns these files. Never print one that holds a 
 | Path | What it holds | Secret? |
 |---|---|---|
 | `config.json` | The server's settings: language, provider, firewall choice, network | **Yes** (keys, hashes): read one key with `jq`, never the file |
+| `agents/<id>/` | One folder per agent. `<id>` is the agent's name in small letters without accents, **its spaces kept** ("Générateur Image" → `generateur image`): quote it in every command (`allkin run 'generateur image' "…"`) | — |
 | `agents/<id>/agent.json` | An agent: its identity, rights, competences, services | May hold a token: read with `jq` on the key you need |
 | `agents/<id>/CLAUDE.md` | Its role | No |
 | `agents/<id>/data/` | Its folder of files (yours is where your commands start) | No |
 | `agents/<id>/memory.json` | Its memory | No |
+| `agents/<id>/README.md` | Its user guide, written in the export window | No |
+| `user-memory.json` | What every agent knows about the user | No |
+| `services/` | The connections to external services, **with their keys** | **Yes**: never read |
+| `sessions.json` | The signed-in devices | **Yes**: never read |
 | `share/` | The shared folder, common to every agent and integration | No |
 | `journal/<YYYY-MM-DD>.jsonl` | The event log, one JSON line per event, chained | No (secrets are masked at writing) |
 | `event-triggers.json` | The actions that wait for an event | No |
@@ -72,6 +77,7 @@ Read only, always — the server owns these files. Never print one that holds a 
 | `plugins/<id>/` | The installed integrations | Their own settings may |
 | `skills/skills/<id>/` | The installed competences | No |
 | `system-history.json` | A week of the machine's processor and memory curves | No |
+| `workspaces.json`, `open-tabs.json`, `system-menu.json`, `categories.json` | The user's windows, workspaces, System menu and agent categories | No |
 | `notifications.json` | The bell's notifications | No |
 | `Trash/` | The bin of the machine's explorer | — |
 | `firewall-trial.json` | A firewall change waiting for its confirmation | No |

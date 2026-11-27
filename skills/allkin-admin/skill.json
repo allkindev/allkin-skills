@@ -1,24 +1,24 @@
 {
-  "version": "1.0.0",
+  "version": "1.0.1",
   "author": "Allkin",
   "category": "operations",
   "drawing": "sliders",
   "locales": {
     "en": {
       "name": "Allkin administration",
-      "description": "Allkin inside out: its installation, service, logs, updates, backups, event log, pages and settings — what the agent does with its own tools, the exact path in the interface for what is yours, and the lines it never crosses."
+      "description": "Allkin inside out: its documentation — agents, conversations, missions, actions, files, pages and settings —, its installation, service, logs, updates, backups and event log. The agent answers your questions about Allkin, does what its own tools allow, gives the exact path in the interface for what is yours, and never crosses Allkin's lines."
     },
     "fr": {
       "name": "Administration d'Allkin",
-      "description": "Allkin de fond en comble : son installation, son service, ses journaux, ses mises à jour, ses sauvegardes, son journal d'événements, ses pages et ses réglages — ce que l'agent fait avec ses propres outils, le chemin exact dans l'interface pour ce qui vous revient, et les limites qu'il ne franchit jamais."
+      "description": "Allkin de fond en comble : sa documentation — agents, conversations, missions, actions, fichiers, pages et réglages —, son installation, son service, ses journaux, ses mises à jour, ses sauvegardes et son journal d'événements. L'agent répond à vos questions sur Allkin, fait ce que ses propres outils permettent, vous donne le chemin exact dans l'interface pour ce qui vous revient, et ne franchit jamais les limites d'Allkin."
     },
     "es": {
       "name": "Administración de Allkin",
-      "description": "Allkin a fondo: su instalación, su servicio, sus registros, sus actualizaciones, sus copias de seguridad, su registro de eventos, sus páginas y ajustes — lo que el agente hace con sus propias herramientas, la ruta exacta en la interfaz para lo que le corresponde a usted, y los límites que nunca cruza."
+      "description": "Allkin a fondo: su documentación — agentes, conversaciones, misiones, acciones, archivos, páginas y ajustes —, su instalación, su servicio, sus registros, sus actualizaciones, sus copias de seguridad y su registro de eventos. El agente responde a sus preguntas sobre Allkin, hace lo que sus propias herramientas permiten, le da la ruta exacta en la interfaz para lo que le corresponde a usted, y nunca cruza los límites de Allkin."
     },
     "de": {
       "name": "Allkin-Administration",
-      "description": "Allkin von Grund auf: Installation, Dienst, Protokolle, Updates, Sicherungen, Ereignisprotokoll, Seiten und Einstellungen — was der Agent mit seinen eigenen Werkzeugen erledigt, der genaue Weg in der Oberfläche für das, was Ihnen zusteht, und die Grenzen, die er nie überschreitet."
+      "description": "Allkin von Grund auf: seine Dokumentation — Agenten, Unterhaltungen, Missionen, Aktionen, Dateien, Seiten und Einstellungen —, Installation, Dienst, Protokolle, Updates, Sicherungen und Ereignisprotokoll. Der Agent beantwortet Ihre Fragen zu Allkin, erledigt, was seine eigenen Werkzeuge erlauben, nennt Ihnen den genauen Weg in der Oberfläche für das, was Ihnen zusteht, und überschreitet nie die Grenzen von Allkin."
     }
   }
 }

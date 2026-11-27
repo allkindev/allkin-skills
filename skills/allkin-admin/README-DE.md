@@ -6,6 +6,9 @@ Seite und jede Einstellung der Oberfläche.
 
 Damit:
 
+- **beantwortet der Agent Ihre Fragen zu Allkin** — wie man einen Agenten erstellt, eine Mission
+  sendet, eine Aktion einrichtet, einen Dienst verbindet, den Bildschirm teilt … — anhand der
+  Dokumentation von Allkin, die er mit sich führt, und sagt Ihnen, wenn er etwas nicht weiß;
 - **untersucht der Agent Allkin** — den Dienst, seine Protokolle, das Ereignisprotokoll, die
   Festplatte, den Port —, bevor er etwas anfasst;
 - **erledigt er mit seinen eigenen Werkzeugen**, wofür Allkin ihm welche gegeben hat: Aktionen,

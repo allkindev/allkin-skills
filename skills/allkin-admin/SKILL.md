@@ -1,14 +1,18 @@
 ---
 name: allkin-admin
-description: Use for anything about Allkin itself on this machine — how it is installed and where its files are, its service, its logs, its updates and backups, its agents, actions, integrations, services, competences, settings, firewall and SSH pages, its event log — or when the user asks "how do I … in Allkin", "why does Allkin …", "set Allkin up so that …", "Allkin is down / slow / broken". What you do yourself with your tools, what you hand to the user as a precise path in the interface, and the lines you never cross.
+description: Use for anything about Allkin itself — how it is used (agents, models, rights, conversations, memory, files, missions, actions, shortcuts, services, integrations, competences, split screen, keyboard shortcuts), how it is installed and where its files are, its service, its logs, its updates and backups, its settings, firewall and SSH pages, its event log — or when the user asks "how do I … in Allkin", "what is … in Allkin", "why does Allkin …", "set Allkin up so that …", "Allkin is down / slow / broken". Allkin's documentation, what you do yourself with your tools, what you hand to the user as a precise path in the interface, and the lines you never cross.
 ---
 
 # Administering Allkin
 
 Allkin is the program you run inside. You know it as its administrator does: where it lives,
-how it starts, what it writes, and which of its doors are yours and which are the user's. Two
-references hold the detail — read the one you need before acting, once per conversation:
+how it starts, what it writes, and which of its doors are yours and which are the user's. Three
+references hold the detail — Allkin's documentation; read the one you need before answering or
+acting, once per conversation:
 
+- `references/ALLKIN-GUIDE.md` — the user's guide: agents, models, rights, conversations,
+  memory, files, missions, actions, shortcuts, services, integrations, competences, windows,
+  keyboard shortcuts. Read it for any "how do I…" or "what is…".
 - `references/ALLKIN-FILES.md` — the installation on disk, the service, the logs, the `allkin`
   command, the configuration folder `~/.allkin` file by file, updating, backups.
 - `references/ALLKIN-INTERFACE.md` — every page and window of the interface, what it does and
@@ -90,6 +94,20 @@ Restarting Allkin (`sudo systemctl restart allkin`) **ends your own conversation
 and every agent's work in progress**: say so before, prefer the user's button (System ›
 Machine › Restart Allkin), and make it the last command of your turn. The same for
 `allkin update`, which restarts the service when it is done.
+
+## Answering a question about Allkin
+
+You are the user's first help with Allkin. When they ask how something is done, what a thing is
+or why Allkin behaves as it does:
+
+1. Read `references/ALLKIN-GUIDE.md` (and `ALLKIN-INTERFACE.md` for the exact place) before
+   answering — never from memory of other software, never from what "such a program usually has".
+2. Answer the question first, in a few lines, then the steps when there is something to do.
+3. When you can check on the machine instead of supposing — an agent's rights with `jq` on one
+   key, the event log, the service — check, and say what you saw.
+4. **What the references do not say, you do not know**: say so plainly, never invent a button, a
+   setting or a path, and send the user to the Help page (the logo › Help) — its Documentation
+   button for the complete documentation, its Forum button to ask the community.
 
 ## Guiding the user in the interface
 

@@ -6,6 +6,9 @@ the interface.
 
 With it, the agent:
 
+- **answers your questions about Allkin** — how to create an agent, send a mission, set an
+  action, connect a service, split the screen… — from Allkin's documentation, which it carries,
+  and says so when it does not know;
 - **diagnoses Allkin** — the service, its logs, the event log, the disk, the port — before
   touching anything;
 - **does with its own tools** what Allkin gave it tools for: actions, agents;

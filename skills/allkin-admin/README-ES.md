@@ -6,6 +6,9 @@ cada página y cada ajuste de la interfaz.
 
 Con ella, el agente:
 
+- **responde a sus preguntas sobre Allkin** — cómo crear un agente, enviar una misión, ajustar
+  una acción, conectar un servicio, dividir la pantalla… — a partir de la documentación de
+  Allkin, que lleva consigo, y le dice cuándo no lo sabe;
 - **diagnostica Allkin** — el servicio, sus registros, el registro de eventos, el disco, el
   puerto — antes de tocar nada;
 - **hace con sus propias herramientas** aquello para lo que Allkin se las dio: las acciones, los
